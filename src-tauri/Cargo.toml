@@ -3,7 +3,7 @@ name = "TrajApp"
 version = "0.7.1"
 description = "A Tauri App"
 authors = ["you"]
-license = ""
+license-file = "../LICENSE"
 repository = ""
 edition = "2021"
 
