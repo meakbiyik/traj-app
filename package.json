@@ -2,6 +2,7 @@
   "name": "trajapp",
   "private": true,
   "version": "0.7.1",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
